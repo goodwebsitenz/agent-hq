@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-28T01:36:37+00:00",
+  "updated": "2026-12-01T13:37:35+00:00",
   "files": [
+    {
+      "name": "Google Search Console — setup steps",
+      "url": "files/google-search-console-setup.md",
+      "kind": "doc",
+      "size": 2975,
+      "meta": "markdown · 3-minute setup · officialreviews.net",
+      "note": "What Enrique does once, what the agent does after verification.",
+      "added": "2026-12-01"
+    },
     {
       "name": "Septifix review",
       "url": "files/septifix-review.txt",
