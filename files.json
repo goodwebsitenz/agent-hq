@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T13:38:35+00:00",
+  "updated": "2026-12-01T13:38:39+00:00",
   "files": [
     {
       "name": "Google Search Console — setup steps",
@@ -9,15 +9,6 @@
       "meta": "markdown · 3-minute setup · officialreviews.net",
       "note": "What Enrique does once, what the agent does after verification.",
       "added": "2026-12-01"
-    },
-    {
-      "name": "prodentim-05-oversized.webp",
-      "url": "files/prodentim-05-oversized.webp",
-      "kind": "image",
-      "size": 77132,
-      "meta": "16:9 · 1344x768 · WebP",
-      "note": "ProDentim — Oversized bleed (navy-cyan)",
-      "added": "2026-11-24"
     },
     {
       "name": "prodentim-04-bottom-bar.webp",
