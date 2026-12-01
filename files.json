@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T13:38:19+00:00",
+  "updated": "2026-12-01T13:38:23+00:00",
   "files": [
     {
       "name": "Google Search Console — setup steps",
@@ -9,15 +9,6 @@
       "meta": "markdown · 3-minute setup · officialreviews.net",
       "note": "What Enrique does once, what the agent does after verification.",
       "added": "2026-12-01"
-    },
-    {
-      "name": "prodentim-09-centre-rule.webp",
-      "url": "files/prodentim-09-centre-rule.webp",
-      "kind": "image",
-      "size": 51982,
-      "meta": "16:9 · 1344x768 · WebP",
-      "note": "ProDentim — Headline split by rule (navy-cyan)",
-      "added": "2026-11-24"
     },
     {
       "name": "prodentim-08-side-rail.webp",
