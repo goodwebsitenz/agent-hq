@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:13:35+00:00",
+  "updated": "2026-12-04T13:13:41+00:00",
   "files": [
     {
       "name": "soulmate-sketch v18 — rendered preview",
@@ -74,6 +74,15 @@
       "added": "2026-12-04"
     },
     {
+      "name": "his-secret-obsession v18 — rendered preview",
+      "url": "files/his-secret-obsession-review-v18-preview.html",
+      "kind": "doc",
+      "size": 21925,
+      "meta": "html · noindex",
+      "note": "Matches the published page.",
+      "added": "2026-12-04"
+    },
+    {
       "name": "his-secret-obsession review v18 (published)",
       "url": "files/his-secret-obsession-review-v18.txt",
       "kind": "doc",
@@ -107,15 +116,6 @@
       "size": 9186,
       "meta": "txt · 1,631 words · 6.8/10",
       "note": "Published review, stripped to plain text for reuse/copywriting. Updated 3 Dec 2026.",
-      "added": "2026-12-04"
-    },
-    {
-      "name": "His Secret Obsession v18 — rendered preview",
-      "url": "files/his-secret-obsession-review-v18-preview.html",
-      "kind": "doc",
-      "size": 21866,
-      "meta": "html · noindex · 12 sections · one table",
-      "note": "Open in a browser to read the draft as a page.",
       "added": "2026-12-04"
     },
     {
