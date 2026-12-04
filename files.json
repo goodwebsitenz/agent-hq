@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:15:03+00:00",
+  "updated": "2026-12-04T13:31:34+00:00",
   "files": [
     {
       "name": "soulmate-sketch v18 — rendered preview",
@@ -116,6 +116,15 @@
       "size": 9186,
       "meta": "txt · 1,631 words · 6.8/10",
       "note": "Published review, stripped to plain text for reuse/copywriting. Updated 3 Dec 2026.",
+      "added": "2026-12-04"
+    },
+    {
+      "name": "Ryan's Shed Plans review v18 (published)",
+      "url": "files/shedplans-review-v18.txt",
+      "kind": "doc",
+      "size": 9465,
+      "meta": "txt · 1,305 words of prose · 12-section format · no score",
+      "note": "New review, published 5 Dec 2026. Facts read live the same day.",
       "added": "2026-12-04"
     },
     {
