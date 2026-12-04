@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:00:11+00:00",
+  "updated": "2026-12-04T13:00:16+00:00",
   "files": [
     {
       "name": "Teds Woodworking v17 — rendered preview",
@@ -26,6 +26,15 @@
       "size": 9186,
       "meta": "txt · 1,631 words · 6.8/10",
       "note": "Published review, stripped to plain text for reuse/copywriting. Updated 3 Dec 2026.",
+      "added": "2026-12-04"
+    },
+    {
+      "name": "Piano For All v18 — rendered preview",
+      "url": "files/pianoforall-review-v18-preview.html",
+      "kind": "doc",
+      "size": 22367,
+      "meta": "html · noindex · 12 sections · one table",
+      "note": "Open in a browser to read the draft as a page.",
       "added": "2026-12-04"
     },
     {
