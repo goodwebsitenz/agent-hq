@@ -1,1 +1,6 @@
-{"ok": true, "active": "goodwebsite", "updated": "2026-12-03T23:12:32+00:00", "source": "agent-hq (static)"}
+{
+  "ok": true,
+  "active": "default",
+  "updated": "2026-12-04T10:48:26Z",
+  "source": "agent-hq (static)"
+}
