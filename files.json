@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T16:23:44+00:00",
+  "updated": "2026-12-04T16:24:19+00:00",
   "files": [
+    {
+      "name": "Water Freedom — faceless video example",
+      "url": "files/water-freedom-example.mp4",
+      "kind": "video",
+      "size": 22643424,
+      "meta": "1:11 · 1920x1080 · 30fps · 22.6 MB",
+      "note": "Review video template: claim, price, what the page omits, verdict, URL",
+      "added": "2026-12-04"
+    },
     {
       "name": "Google Search Console — setup steps",
       "url": "files/google-search-console-setup.md",
