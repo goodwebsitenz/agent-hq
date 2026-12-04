@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T11:50:26+00:00",
+  "updated": "2026-12-04T11:50:32+00:00",
   "files": [
+    {
+      "name": "Teds Woodworking v14 — rendered preview",
+      "url": "files/teds-woodworking-review-preview.html",
+      "kind": "doc",
+      "size": 19798,
+      "meta": "html · 1,589 words · noindex",
+      "note": "Open in a browser to see the draft as published page. Not live on the site.",
+      "added": "2026-12-04"
+    },
     {
       "name": "Teds Woodworking review v14 (draft for approval)",
       "url": "files/teds-woodworking-review-v14.txt",
