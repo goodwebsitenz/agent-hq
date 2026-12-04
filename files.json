@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:13:31+00:00",
+  "updated": "2026-12-04T13:13:35+00:00",
   "files": [
     {
       "name": "soulmate-sketch v18 — rendered preview",
@@ -74,6 +74,15 @@
       "added": "2026-12-04"
     },
     {
+      "name": "his-secret-obsession review v18 (published)",
+      "url": "files/his-secret-obsession-review-v18.txt",
+      "kind": "doc",
+      "size": 9420,
+      "meta": "txt · 12-section format · no score",
+      "note": "Published 5 Dec 2026; lead and limitation wording softened.",
+      "added": "2026-12-04"
+    },
+    {
       "name": "Teds Woodworking v17 — rendered preview",
       "url": "files/teds-woodworking-review-v17-preview.html",
       "kind": "doc",
@@ -107,15 +116,6 @@
       "size": 21866,
       "meta": "html · noindex · 12 sections · one table",
       "note": "Open in a browser to read the draft as a page.",
-      "added": "2026-12-04"
-    },
-    {
-      "name": "His Secret Obsession review v18 (draft for approval)",
-      "url": "files/his-secret-obsession-review-v18.txt",
-      "kind": "doc",
-      "size": 9361,
-      "meta": "txt · same 12-section format as v17 · no score",
-      "note": "Prose rewritten to the 5 Dec voice standard; facts re-read 5 Dec 2026.",
       "added": "2026-12-04"
     },
     {
