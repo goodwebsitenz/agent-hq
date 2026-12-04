@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:00:48+00:00",
+  "updated": "2026-12-04T13:00:53+00:00",
   "files": [
     {
       "name": "Teds Woodworking v17 — rendered preview",
@@ -98,6 +98,15 @@
       "size": 9000,
       "meta": "txt · same 12-section format as v17 · no score",
       "note": "Prose rewritten to the 5 Dec voice standard; facts re-read 5 Dec 2026.",
+      "added": "2026-12-04"
+    },
+    {
+      "name": "His Secret Obsession v18 — rendered preview",
+      "url": "files/his-secret-obsession-review-v18-preview.html",
+      "kind": "doc",
+      "size": 21866,
+      "meta": "html · noindex · 12 sections · one table",
+      "note": "Open in a browser to read the draft as a page.",
       "added": "2026-12-04"
     },
     {
