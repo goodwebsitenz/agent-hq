@@ -1,2 +1,0 @@
-To https://github.com/goodwebsitenz/agent-hq.git
-   99ee754..d12af74  HEAD -> main
