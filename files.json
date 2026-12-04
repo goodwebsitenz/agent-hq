@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:13:18+00:00",
+  "updated": "2026-12-04T13:13:23+00:00",
   "files": [
     {
       "name": "soulmate-sketch v18 — rendered preview",
@@ -35,6 +35,15 @@
       "size": 9517,
       "meta": "txt · 12-section format · no score",
       "note": "Published 5 Dec 2026; lead and limitation wording softened.",
+      "added": "2026-12-04"
+    },
+    {
+      "name": "instadoodle v18 — rendered preview",
+      "url": "files/instadoodle-review-v18-preview.html",
+      "kind": "doc",
+      "size": 21979,
+      "meta": "html · noindex",
+      "note": "Matches the published page.",
       "added": "2026-12-04"
     },
     {
@@ -89,15 +98,6 @@
       "size": 9218,
       "meta": "txt · same 12-section format as v17 · no score",
       "note": "Prose rewritten to the 5 Dec voice standard; facts re-read 5 Dec 2026.",
-      "added": "2026-12-04"
-    },
-    {
-      "name": "InstaDoodle v18 — rendered preview",
-      "url": "files/instadoodle-review-v18-preview.html",
-      "kind": "doc",
-      "size": 21962,
-      "meta": "html · noindex · 12 sections · one table",
-      "note": "Open in a browser to read the draft as a page.",
       "added": "2026-12-04"
     },
     {
