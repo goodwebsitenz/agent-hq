@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:50:32+00:00",
+  "updated": "2026-12-04T12:23:45+00:00",
   "files": [
     {
       "name": "Teds Woodworking v14 — rendered preview",
@@ -8,6 +8,15 @@
       "size": 19798,
       "meta": "html · 1,589 words · noindex",
       "note": "Open in a browser to see the draft as published page. Not live on the site.",
+      "added": "2026-12-04"
+    },
+    {
+      "name": "Teds Woodworking review v15 (draft for approval)",
+      "url": "files/teds-woodworking-review-v15.txt",
+      "kind": "doc",
+      "size": 8407,
+      "meta": "txt · 1,180 words of prose · no score",
+      "note": "Maximum-natural rewrite: 6 sections, no score, no drama headings, no template blocks. Facts re-checked 5 Dec 2026. Not published.",
       "added": "2026-12-04"
     },
     {
