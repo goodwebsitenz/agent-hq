@@ -1,16 +1,15 @@
 Teds Woodworking Review: 16,000 Plans for $67
 =============================================
 
-Draft v17 for approval, not published. Same section format as v14 (jump menu, pros and cons,
-what's included, comparison table, final thoughts), prose rewritten to the current voice
-standard, search/filter claim corrected against the live page. No score. Facts re-read
-5 December 2026.
+Draft v17 for approval, not published. Section format as v14 (jump menu, pros and cons,
+what's included, comparison table, final thoughts). Prose rewritten to the current voice
+standard. No score. Facts re-read 5 December 2026.
 
 ------------------------------------------------------------
 
 Teds Woodworking is a downloadable library of woodworking plans: 16,000 of them, according to the offer page, sold as lifetime access for a one-time $67.
 
-Plans come with cut lists, and the members area is described as searchable by keyword, filterable by category and sortable by difficulty. Five extras are bundled in, including a CAD viewer and a single custom plan request. You cannot look through the library before you pay.
+Plans come with cut lists, and the members area is described as searchable by keyword, filterable by category and sortable by difficulty. Five extras are bundled in, including a CAD viewer and a single custom plan request. The one thing you cannot do is browse the plans first, though the page does offer sample pages to look at before you buy.
 
 It suits a home woodworker who builds several projects a year and would rather own a library than buy plans one at a time.
 
@@ -50,23 +49,16 @@ On this page
 Pros
 
 - $67 once, with no renewal
-
 - Cut lists print board sizes and quantities with every plan
-
 - Searchable by keyword, filterable by category, sortable by difficulty
-
 - Plans open on a phone at the bench
-
 - One custom plan request included
 
 Cons
 
 - The 16,000 figure can't be counted without buying
-
 - No preview of the plans themselves
-
 - Videos are walk-throughs of finished builds, not teaching
-
 - The drawings assume you already read plans
 
 ## What's Included
@@ -117,7 +109,7 @@ Plans can be downloaded, and the offer page also posts them on DVDs or a USB dri
 
 The 16,000 figure cannot be checked from outside, and neither can the page's claim that every plan has been built and tested in their workshop. Both mean you are buying on the strength of a description and a few sample plans.
 
-There is no preview of the library. Sample plans are offered, but they show the style rather than the plans you would actually build, and the search cannot be tried for the same reason.
+The preview stops at samples. They show the style rather than the plans you would actually build, and the search cannot be tried for the same reason.
 
 The plans assume you can read a drawing. Nothing explains how to cut a tenon or which blade to fit, so a beginner who wants to be shown what to do will find the library thin, and the videos do not fill that gap.
 
