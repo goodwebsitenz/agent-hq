@@ -1,15 +1,6 @@
 {
-  "updated": "2026-12-04T16:22:52+00:00",
+  "updated": "2026-12-04T16:22:56+00:00",
   "files": [
-    {
-      "name": "septifix v18 — rendered preview",
-      "url": "files/septifix-review-v18-preview.html",
-      "kind": "doc",
-      "size": 21740,
-      "meta": "html · noindex",
-      "note": "Matches the published page.",
-      "added": "2026-12-04"
-    },
     {
       "name": "septifix review v18 (published)",
       "url": "files/septifix-review-v18.txt",
