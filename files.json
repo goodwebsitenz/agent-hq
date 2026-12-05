@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-05T02:49:40+00:00",
+  "updated": "2026-12-05T03:01:24+00:00",
   "files": [
     {
-      "name": "Water Freedom System — cut v3.1 (74s)",
+      "name": "Water Freedom System — cut v4 (74s)",
       "url": "files/water-freedom-example.mp4",
       "kind": "video",
-      "size": 39672840,
+      "size": 39613221,
       "meta": "1:14 · 1920x1080 · H.264 + AAC stereo · 40 MB",
-      "note": "Fixed: full last line, proper fade-out, no illustrative pills, no third-party branding.",
+      "note": "v4: 16 of 18 shots now photo-backed; only 2 cards left.",
       "added": "2026-12-05"
     },
     {
