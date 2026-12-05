@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-05T02:20:51+00:00",
+  "updated": "2026-12-05T02:49:40+00:00",
   "files": [
     {
-      "name": "Water Freedom System — cut v3 (71s)",
+      "name": "Water Freedom System — cut v3.1 (74s)",
       "url": "files/water-freedom-example.mp4",
       "kind": "video",
-      "size": 38838370,
-      "meta": "1:11 · 1920x1080 · H.264 + AAC stereo · 39 MB",
-      "note": "v3: phrase shaping, falling cadence, room tone, new retention script.",
+      "size": 39672840,
+      "meta": "1:14 · 1920x1080 · H.264 + AAC stereo · 40 MB",
+      "note": "Fixed: full last line, proper fade-out, no illustrative pills, no third-party branding.",
       "added": "2026-12-05"
     },
     {
