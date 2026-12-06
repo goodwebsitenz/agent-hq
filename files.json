@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-05T14:14:30+00:00",
+  "updated": "2026-12-06T11:53:09+00:00",
   "files": [
+    {
+      "name": "genius-switch-video.mp4",
+      "url": "files/genius-switch-video.mp4",
+      "kind": "video",
+      "size": 32198374,
+      "meta": "The Genius Switch — review video (73s, 1080p)",
+      "note": "",
+      "added": "2026-12-06"
+    },
     {
       "name": "Water Freedom System — cut v4 (74s)",
       "url": "files/water-freedom-example.mp4",
