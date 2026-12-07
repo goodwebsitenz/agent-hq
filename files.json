@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T10:07:45+00:00",
+  "updated": "2026-12-07T10:43:32+00:00",
   "files": [
+    {
+      "name": "instadoodle-video.mp4",
+      "url": "files/instadoodle-video.mp4",
+      "kind": "video",
+      "size": 31791221,
+      "meta": "72.6s · 1344x768 · H.264",
+      "note": "",
+      "added": "2026-12-07"
+    },
     {
       "name": "The Brain Song — review video (73s)",
       "url": "files/brainsong-video.mp4",
