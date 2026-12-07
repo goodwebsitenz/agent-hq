@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T10:44:06+00:00",
+  "updated": "2026-12-07T10:44:36+00:00",
   "files": [
+    {
+      "name": "shedplans-video.mp4",
+      "url": "files/shedplans-video.mp4",
+      "kind": "video",
+      "size": 31488482,
+      "meta": "73.0s · 1344x768 · H.264",
+      "note": "",
+      "added": "2026-12-07"
+    },
     {
       "name": "pianoforall-video.mp4",
       "url": "files/pianoforall-video.mp4",
