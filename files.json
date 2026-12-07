@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T10:07:08+00:00",
+  "updated": "2026-12-07T10:07:45+00:00",
   "files": [
     {
       "name": "The Brain Song — review video (73s)",
@@ -17,6 +17,15 @@
       "size": 30899455,
       "meta": "1920x1080 · 72.9s · 4.2 Mbps · AAC 192k",
       "note": "Verdict: a drawing and a story for 7, small print is the honest part. Facts checked 7 Dec 2026.",
+      "added": "2026-12-07"
+    },
+    {
+      "name": "Septifix — review video (72s)",
+      "url": "files/septifix-video.mp4",
+      "kind": "video",
+      "size": 31396092,
+      "meta": "1920x1080 · 71.7s · 4.2 Mbps · AAC 192k",
+      "note": "Verdict: cheap maintenance, not a repair. Facts checked 7 Dec 2026.",
       "added": "2026-12-07"
     },
     {
