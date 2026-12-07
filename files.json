@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T10:43:32+00:00",
+  "updated": "2026-12-07T10:44:06+00:00",
   "files": [
+    {
+      "name": "pianoforall-video.mp4",
+      "url": "files/pianoforall-video.mp4",
+      "kind": "video",
+      "size": 35040155,
+      "meta": "77.3s · 1344x768 · H.264",
+      "note": "",
+      "added": "2026-12-07"
+    },
     {
       "name": "instadoodle-video.mp4",
       "url": "files/instadoodle-video.mp4",
