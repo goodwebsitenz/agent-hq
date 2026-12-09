@@ -1,4 +1,14 @@
 {
-  "updated": "2026-12-09T01:02:15+00:00",
-  "files": []
+  "updated": "2026-12-09T01:02:23+00:00",
+  "files": [
+    {
+      "name": "Google Search Console — healthadvisory.co.nz setup",
+      "url": "files/gsc-setup-healthadvisory.md",
+      "kind": "doc",
+      "size": 2572,
+      "meta": "markdown · 5-minute setup · healthadvisory.co.nz",
+      "note": "What you do once to open Google query and position data; what the agent does after.",
+      "added": "2026-12-09"
+    }
+  ]
 }
