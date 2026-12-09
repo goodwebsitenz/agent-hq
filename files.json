@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T01:02:23+00:00",
+  "updated": "2026-12-09T13:13:39+00:00",
   "files": [
+    {
+      "name": "SEO: two logins, 5 minutes",
+      "url": "files/seo-next-steps.md",
+      "kind": "doc",
+      "size": 3708,
+      "meta": "10 Dec 2026 · 2 tasks",
+      "note": "YouTube phone verification + Bing Webmaster Tools — the two things only you can do",
+      "added": "2026-12-09"
+    },
     {
       "name": "Google Search Console — healthadvisory.co.nz setup",
       "url": "files/gsc-setup-healthadvisory.md",
