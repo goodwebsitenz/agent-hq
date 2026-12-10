@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T13:13:39+00:00",
+  "updated": "2026-12-10T11:53:05+00:00",
   "files": [
+    {
+      "name": "YouTube SEO — the two clicks",
+      "url": "files/youtube-seo-setup.md",
+      "kind": "doc",
+      "size": 3310,
+      "meta": "2 steps · 5 min",
+      "note": "Phone verify + OAuth consent, then what I do with them",
+      "added": "2026-12-10"
+    },
     {
       "name": "SEO: two logins, 5 minutes",
       "url": "files/seo-next-steps.md",
