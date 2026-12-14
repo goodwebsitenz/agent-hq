@@ -1,15 +1,6 @@
 {
-  "updated": "2026-12-14T09:00:34+00:00",
+  "updated": "2026-12-14T11:27:16+00:00",
   "files": [
-    {
-      "name": "One login left — Bing Webmaster Tools",
-      "url": "files/seo-next-steps.md",
-      "kind": "doc",
-      "size": 2573,
-      "meta": "1 step · 2 min",
-      "note": "Bing import from GSC; YouTube steps moved out",
-      "added": "2026-12-10"
-    },
     {
       "name": "Google Search Console — healthadvisory.co.nz setup",
       "url": "files/gsc-setup-healthadvisory.md",
