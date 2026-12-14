@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T13:13:27+00:00",
+  "updated": "2026-12-14T13:13:59+00:00",
   "files": [
     {
       "name": "backlink-outreach-targets.md",
@@ -9,15 +9,6 @@
       "meta": "markdown · verified 15 Dec 2026 · all clusters",
       "note": "Where to get real backlinks: directories, journalist platforms, roundups that link out, communities.",
       "added": "2026-12-14"
-    },
-    {
-      "name": "Google Search Console — healthadvisory.co.nz setup",
-      "url": "files/gsc-setup-healthadvisory.md",
-      "kind": "doc",
-      "size": 2572,
-      "meta": "markdown · 5-minute setup · healthadvisory.co.nz",
-      "note": "What you do once to open Google query and position data; what the agent does after.",
-      "added": "2026-12-09"
     }
   ]
 }
