@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T13:48:30+00:00",
+  "updated": "2026-12-14T13:51:34+00:00",
   "files": [
     {
       "name": "backlink-outreach-targets.md",
@@ -8,6 +8,15 @@
       "size": 7291,
       "meta": "markdown · all 6 clusters · updated 15 Dec 2026",
       "note": "Directories, guest-post blogs, roundups and communities for every cluster; plus what the agent tried.",
+      "added": "2026-12-14"
+    },
+    {
+      "name": "Promotion plan — all 27 articles (pins + where to post)",
+      "url": "files/promotion-plan-all-articles.md",
+      "kind": "doc",
+      "size": 29073,
+      "meta": "markdown · 27 articles · pins built · 15 Dec 2026",
+      "note": "Every article: pin image, pin title and description, where to post, plus the link targets for all clusters.",
       "added": "2026-12-14"
     },
     {
