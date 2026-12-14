@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-14T13:51:38+00:00",
+  "updated": "2026-12-14T13:56:56+00:00",
   "files": [
     {
       "name": "Promotion plan — all 27 articles (pins + where to post)",
       "url": "files/promotion-plan-all-articles.md",
       "kind": "doc",
-      "size": 29073,
-      "meta": "markdown · 27 articles · pins built · 15 Dec 2026",
-      "note": "Every article: pin image, pin title and description, where to post, plus the link targets for all clusters.",
+      "size": 29210,
+      "meta": "27 articles · 6 clusters · 15 Dec 2026",
+      "note": "Pin title/description, boards, subreddits, forums, guest-post blogs, Feedspot lists per article",
       "added": "2026-12-14"
     },
     {
