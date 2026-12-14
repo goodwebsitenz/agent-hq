@@ -339,6 +339,7 @@ pitch in section 5-style, swapping in the page to link from the list at the end 
 **Homesteading / off-grid**
 - https://amodernhomestead.com/guest-post/ — "Guest Posting Application" form
 - Link: https://officialreviews.net/water-freedom-system-review/ or the smart water box comparison
+- Off-grid list scanned too (16 blogs): no guest-post pages found.
 
 **Wellness / supplements**
 - https://mindbodygreen.com/contribute/ — "Write For Us" page (large site, real editorial process)
@@ -347,6 +348,7 @@ pitch in section 5-style, swapping in the page to link from the list at the end 
 - https://ancestral-nutrition.com/guest-post/ — runs guest posts
 - Link: https://officialreviews.net/cost-per-serving-calculator/ (a how-to-price-a-supplement
   article links it naturally) or a review
+- Nutrition list scanned too (35 blogs): no guest-post pages found.
 
 **Piano / music**
 - https://practisingthepiano.com/guest-post/ — publishes guest posts
