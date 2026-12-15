@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T13:56:56+00:00",
+  "updated": "2026-12-15T06:01:46+00:00",
   "files": [
+    {
+      "name": "Article editorial standard — the full article prompt",
+      "url": "files/article-creation-prompt.md",
+      "kind": "doc",
+      "size": 51483,
+      "meta": "markdown · editorial standard · 22 sections · base for any NZ article site",
+      "note": "Selection, sourcing, scoring, structure, compliance, SEO, images, daily workflow, plus dated amendments.",
+      "added": "2026-12-15"
+    },
     {
       "name": "Promotion plan — all 27 articles (pins + where to post)",
       "url": "files/promotion-plan-all-articles.md",
