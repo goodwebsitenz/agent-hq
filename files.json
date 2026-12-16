@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:41:15+00:00",
+  "updated": "2026-12-16T15:59:36+00:00",
   "files": [
     {
       "name": "The Constant Gambler — status + what I still need",
@@ -8,6 +8,15 @@
       "size": 3344,
       "meta": "16 Dec 2026 · Bing + length decided",
       "note": "Pivot status: Bing steps, tools list, affiliate targets",
+      "added": "2026-12-16"
+    },
+    {
+      "name": "TCG — Tool demand & rationale (per tool)",
+      "url": "files/tcg-tool-demand-breakdown-2026-12-17.md",
+      "kind": "doc",
+      "size": 29633,
+      "meta": "34 tools · Bing volume + autocomplete",
+      "note": "Per-tool breakdown: what it does, measured demand, why include, grade. Companion to the capability assessment.",
       "added": "2026-12-16"
     },
     {
