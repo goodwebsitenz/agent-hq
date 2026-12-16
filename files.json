@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T06:01:46+00:00",
+  "updated": "2026-12-16T03:23:01+00:00",
   "files": [
+    {
+      "name": "The Constant Gambler — what I need from you to start",
+      "url": "files/tcg-needs-2026-12-16.md",
+      "kind": "doc",
+      "size": 3405,
+      "meta": "16 Dec 2026 · 4 asks",
+      "note": "Site pivot: keyword source, tools list, affiliate targets, 2 editorial decisions",
+      "added": "2026-12-16"
+    },
     {
       "name": "Article editorial standard — the full article prompt",
       "url": "files/article-creation-prompt.md",
