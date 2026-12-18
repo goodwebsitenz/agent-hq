@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T11:31:32+00:00",
+  "updated": "2026-12-18T11:31:38+00:00",
   "files": [
+    {
+      "name": "Threads — healthadvisory.co.nz setup",
+      "url": "files/threads-setup-healthadvisory.md",
+      "kind": "doc",
+      "size": 3861,
+      "meta": "markdown · 10-minute phone setup · healthadvisory.co.nz",
+      "note": "Make the Threads profile + Meta app, send me the token.",
+      "added": "2026-12-18"
+    },
     {
       "name": "The Constant Gambler — status + what I still need",
       "url": "files/tcg-needs-2026-12-16.md",
