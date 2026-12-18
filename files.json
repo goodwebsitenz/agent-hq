@@ -1,15 +1,6 @@
 {
-  "updated": "2026-12-18T16:46:54+00:00",
+  "updated": "2026-12-18T16:47:30+00:00",
   "files": [
-    {
-      "name": "ZZ delete test",
-      "url": "files/zz-delete-test.md",
-      "kind": "doc",
-      "size": 49,
-      "meta": "test",
-      "note": "Temporary — safe to delete.",
-      "added": "2026-12-18"
-    },
     {
       "name": "Threads — healthadvisory.co.nz setup",
       "url": "files/threads-setup-healthadvisory.md",
