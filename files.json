@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:59:36+00:00",
+  "updated": "2026-12-18T11:31:32+00:00",
   "files": [
     {
       "name": "The Constant Gambler — status + what I still need",
@@ -44,15 +44,6 @@
       "size": 29210,
       "meta": "27 articles · 6 clusters · 15 Dec 2026",
       "note": "Pin title/description, boards, subreddits, forums, guest-post blogs, Feedspot lists per article",
-      "added": "2026-12-14"
-    },
-    {
-      "name": "Google Search Console — healthadvisory.co.nz setup",
-      "url": "files/gsc-setup-healthadvisory.md",
-      "kind": "doc",
-      "size": 2572,
-      "meta": "markdown · 5-minute setup · healthadvisory.co.nz",
-      "note": "What you do once to open Google query and position data; what the agent does after.",
       "added": "2026-12-14"
     }
   ]
