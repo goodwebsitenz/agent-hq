@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T16:47:30+00:00",
+  "updated": "2026-12-20T02:27:45+00:00",
   "files": [
+    {
+      "name": "TCG — Content Channel Accounts Checklist (2026-12-20)",
+      "url": "files/tcg-accounts-checklist-2026-12-20.md",
+      "kind": "doc",
+      "size": 2904,
+      "meta": "doc · 2026-12-20",
+      "note": "Which content channels the agent can log into, and what Enrique needs to create/confirm (YouTube login, affiliate links).",
+      "added": "2026-12-20"
+    },
     {
       "name": "Threads — healthadvisory.co.nz setup",
       "url": "files/threads-setup-healthadvisory.md",
