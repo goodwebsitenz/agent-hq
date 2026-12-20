@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-20T02:27:45+00:00",
+  "updated": "2026-12-20T09:03:31+00:00",
   "files": [
+    {
+      "name": "TCG — Tool-anchored search demand, refreshed (2026-12-20)",
+      "url": "files/tcg-tool-query-map-2026-12-20.md",
+      "kind": "doc",
+      "size": 5425,
+      "meta": "doc · 2026-12-20 · Bing 25wk",
+      "note": "Refreshed Bing demand for the 14 live tools, clustered per tool, with the article each should pair with.",
+      "added": "2026-12-20"
+    },
     {
       "name": "TCG — Content Channel Accounts Checklist (2026-12-20)",
       "url": "files/tcg-accounts-checklist-2026-12-20.md",
