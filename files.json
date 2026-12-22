@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T12:35:56+00:00",
+  "updated": "2026-12-22T12:36:01+00:00",
   "files": [
     {
       "name": "TCG — Poker Hand Rankings (video)",
@@ -17,6 +17,15 @@
       "size": 5730,
       "meta": "SRT · 5:32 · 66 cues",
       "note": "Captions for the poker hand rankings video. Upload alongside the mp4.",
+      "added": "2026-12-22"
+    },
+    {
+      "name": "TCG — Martingale 50,000 spins (captions)",
+      "url": "files/tcg-martingale-50000-spins.srt",
+      "kind": "subs",
+      "size": 6508,
+      "meta": "SRT · 5:30",
+      "note": "Captions for the Martingale video.",
       "added": "2026-12-22"
     },
     {
