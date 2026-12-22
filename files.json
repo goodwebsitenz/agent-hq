@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T12:36:26+00:00",
+  "updated": "2026-12-22T13:36:51+00:00",
   "files": [
+    {
+      "name": "or-youtube-video-prompt.md",
+      "url": "files/or-youtube-video-prompt.md",
+      "kind": "doc",
+      "size": 9418,
+      "meta": "Markdown · 9.4 KB · 8-step prompt + porting notes",
+      "note": "Official Reviews — daily YouTube review video prompt (verbatim) + porting checklist",
+      "added": "2026-12-22"
+    },
     {
       "name": "TCG — Poker video: YouTube metadata",
       "url": "files/tcg-youtube-meta-poker-hand-rankings.txt",
