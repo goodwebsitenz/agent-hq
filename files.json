@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T13:40:48+00:00",
+  "updated": "2026-12-22T13:40:52+00:00",
   "files": [
     {
       "name": "or-youtube-video-prompt.md",
@@ -17,15 +17,6 @@
       "size": 10128609,
       "meta": "5:32 · 1920x1080 · 25fps · NZ voiceover",
       "note": "YouTube video #2. Poker hand rankings, why the order is what it is, real 7-card frequencies, ranges, equity (AA vs KK 82.1%, AKs vs QQ 46.1%), short deck. Segues to the hand-ranking trainer + equity calculator.",
-      "added": "2026-12-22"
-    },
-    {
-      "name": "TCG — Martingale 50,000 spins (captions)",
-      "url": "files/tcg-martingale-50000-spins.srt",
-      "kind": "subs",
-      "size": 6508,
-      "meta": "SRT · 5:30",
-      "note": "Captions for the Martingale video.",
       "added": "2026-12-22"
     },
     {
