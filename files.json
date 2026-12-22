@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T13:40:52+00:00",
+  "updated": "2026-12-22T13:40:59+00:00",
   "files": [
     {
       "name": "or-youtube-video-prompt.md",
@@ -27,15 +27,6 @@
       "meta": "5:30 · 1920x1080 · 25fps · NZ voiceover",
       "note": "YouTube video #1. 500 sessions x 100 spins on the live roulette system simulator: 87.2% of Martingale sessions went broke vs 6.0% flat betting. Segues to the roulette betting system simulator.",
       "added": "2026-12-22"
-    },
-    {
-      "name": "TCG — Tool-anchored search demand, refreshed (2026-12-20)",
-      "url": "files/tcg-tool-query-map-2026-12-20.md",
-      "kind": "doc",
-      "size": 5425,
-      "meta": "doc · 2026-12-20 · Bing 25wk",
-      "note": "Refreshed Bing demand for the 14 live tools, clustered per tool, with the article each should pair with.",
-      "added": "2026-12-20"
     },
     {
       "name": "TCG — Content Channel Accounts Checklist (2026-12-20)",
