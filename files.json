@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T12:36:01+00:00",
+  "updated": "2026-12-22T12:36:10+00:00",
   "files": [
     {
       "name": "TCG — Poker Hand Rankings (video)",
@@ -8,6 +8,15 @@
       "size": 10128609,
       "meta": "5:32 · 1920x1080 · 25fps · NZ voiceover",
       "note": "YouTube video #2. Poker hand rankings, why the order is what it is, real 7-card frequencies, ranges, equity (AA vs KK 82.1%, AKs vs QQ 46.1%), short deck. Segues to the hand-ranking trainer + equity calculator.",
+      "added": "2026-12-22"
+    },
+    {
+      "name": "TCG — Poker Hand Rankings (thumbnail)",
+      "url": "files/tcg-poker-hand-rankings-thumb.jpg",
+      "kind": "image",
+      "size": 29223,
+      "meta": "1280x720 JPG",
+      "note": "YouTube thumbnail for the poker hand rankings video.",
       "added": "2026-12-22"
     },
     {
