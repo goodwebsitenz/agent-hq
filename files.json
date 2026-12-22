@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T12:36:21+00:00",
+  "updated": "2026-12-22T12:36:26+00:00",
   "files": [
     {
       "name": "TCG — Poker video: YouTube metadata",
@@ -35,6 +35,15 @@
       "size": 5730,
       "meta": "SRT · 5:32 · 66 cues",
       "note": "Captions for the poker hand rankings video. Upload alongside the mp4.",
+      "added": "2026-12-22"
+    },
+    {
+      "name": "TCG — Martingale video: YouTube metadata",
+      "url": "files/tcg-youtube-meta-martingale.txt",
+      "kind": "doc",
+      "size": 1789,
+      "meta": "title · description · chapters · tags",
+      "note": "Copy-paste upload metadata for the Martingale video.",
       "added": "2026-12-22"
     },
     {
