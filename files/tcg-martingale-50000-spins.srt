@@ -1,0 +1,208 @@
+1
+00:00:00,000 --> 00:00:03,600
+Martingale is the oldest betting system in the world.
+
+2
+00:00:03,820 --> 00:00:10,204
+Double your bet after every loss, and one win recovers everything — plus one unit of profit.
+
+3
+00:00:10,424 --> 00:00:16,592
+It has been sold to gamblers for two hundred years, and on paper, it looks impossible to beat.
+
+4
+00:00:16,812 --> 00:00:23,220
+So I put it through fifty thousand spins of a real roulette wheel. Here is what actually happens.
+
+5
+00:00:23,670 --> 00:00:26,214
+Here is how the system works.
+
+6
+00:00:26,434 --> 00:00:32,362
+You bet ten dollars on an even-money bet — red or black, odd or even.
+
+7
+00:00:32,582 --> 00:00:41,606
+If you lose, you bet twenty. Lose again, forty. Then eighty. Then a hundred and sixty.
+
+8
+00:00:41,826 --> 00:00:50,730
+The moment you win, you have recovered every loss and you are one unit — ten dollars — ahead. Then you start again at ten.
+
+9
+00:00:51,180 --> 00:00:55,548
+The catch is that the bets double, so the losses grow fast.
+
+10
+00:00:55,768 --> 00:00:59,728
+Four losses in a row costs you a hundred and fifty dollars.
+
+11
+00:00:59,948 --> 00:01:06,908
+The fifth loss needs a hundred and sixty dollar stake — and on a two hundred dollar bankroll, you do not have it.
+
+12
+00:01:07,128 --> 00:01:15,384
+And a run of five is not a rare disaster. On a single-zero wheel, red loses slightly more often than half the time.
+
+13
+00:01:15,603 --> 00:01:24,652
+Simulate a hundred spins and there is an eighty-five percent chance you hit a run of five. That is the number nobody selling a system mentions.
+
+14
+00:01:25,102 --> 00:01:27,310
+So here is the test.
+
+15
+00:01:27,530 --> 00:01:33,433
+A standard European wheel — single zero, two point seven percent house edge.
+
+16
+00:01:33,653 --> 00:01:39,438
+Ten dollar base stake, two hundred dollar bankroll, one hundred spins per session.
+
+17
+00:01:39,658 --> 00:01:49,834
+Then five hundred separate sessions. Fifty thousand spins in total. Not one lucky night — five hundred nights, all averaged out.
+
+18
+00:01:50,284 --> 00:01:52,300
+Here is the result.
+
+19
+00:01:52,520 --> 00:01:58,016
+The average session finished at a hundred and seventy-eight dollars, down from two hundred.
+
+20
+00:01:58,236 --> 00:02:03,540
+The median session — the typical night — finished at exactly a hundred.
+
+21
+00:02:03,760 --> 00:02:10,599
+The best of the five hundred sessions ended at eight hundred and twenty dollars. The worst ended at zero.
+
+22
+00:02:10,819 --> 00:02:16,412
+And this is the number that matters: eighty-seven point two percent of sessions went broke.
+
+23
+00:02:16,632 --> 00:02:19,992
+Not a bad night. Broke.
+
+24
+00:02:20,442 --> 00:02:29,129
+Now compare it to flat betting — the same wheel, the same bankroll, the same hundred spins, just always betting ten dollars.
+
+25
+00:02:29,349 --> 00:02:37,126
+Average result: a hundred and seventy-five dollars. Virtually identical to Martingale's hundred and seventy-eight.
+
+26
+00:02:37,346 --> 00:02:45,961
+But look at the risk. Flat betting went broke in six percent of sessions. Martingale, eighty-seven percent.
+
+27
+00:02:46,181 --> 00:02:50,429
+Same average. Completely different ride.
+
+28
+00:02:50,649 --> 00:02:57,945
+That is all a betting system does. It does not change what you lose on average — it changes how you lose it.
+
+29
+00:02:58,395 --> 00:03:01,539
+And here is the reason, in one line.
+
+30
+00:03:01,759 --> 00:03:05,911
+The house edge is charged per dollar wagered, not per session.
+
+31
+00:03:06,131 --> 00:03:14,771
+Martingale put an average of eight hundred and sixty dollars through the wheel per session. Two point seven percent of that is twenty-three dollars.
+
+32
+00:03:14,991 --> 00:03:21,327
+The simulated average loss was twenty-two dollars. The maths and the simulation agree.
+
+33
+00:03:21,547 --> 00:03:28,147
+The system did not beat the edge. It just changed the size of the bets the edge was charged on.
+
+34
+00:03:28,597 --> 00:03:31,405
+So what if you bring a bigger bankroll?
+
+35
+00:03:31,625 --> 00:03:42,041
+With a thousand dollars, Martingale survives longer. Ruin drops to forty-seven percent, and the average session finishes at nine hundred and sixty-six dollars.
+
+36
+00:03:42,261 --> 00:03:50,037
+But the amount wagered almost triples — over twenty-three hundred dollars per session — and the expected loss rises with it.
+
+37
+00:03:50,257 --> 00:03:56,017
+You are not avoiding the edge. You are buying a longer session at the same price.
+
+38
+00:03:56,237 --> 00:04:04,349
+There is no bankroll big enough to turn a negative expectation positive. There is only one big enough to make the losing take longer.
+
+39
+00:04:04,799 --> 00:04:07,535
+And it gets worse on the wrong table.
+
+40
+00:04:07,755 --> 00:04:14,235
+The same simulation on an American wheel — double zero, five point three percent edge.
+
+41
+00:04:14,455 --> 00:04:21,607
+Ruin goes to ninety-two point six percent. The average session ends at a hundred and forty-six dollars.
+
+42
+00:04:21,827 --> 00:04:25,859
+Which brings us to the only thing that actually changes your odds.
+
+43
+00:04:26,309 --> 00:04:28,805
+Nothing in a betting progression.
+
+44
+00:04:29,025 --> 00:04:32,241
+What changes your odds is the wheel and the bet.
+
+45
+00:04:32,461 --> 00:04:39,253
+Single zero instead of double zero takes the edge from five point two six percent down to two point seven.
+
+46
+00:04:39,473 --> 00:04:48,737
+A table with la partage — where you get half your even-money bet back when the ball lands on zero — takes it to about one point three five percent.
+
+47
+00:04:48,957 --> 00:04:53,445
+That one rule is worth more than every betting system ever published.
+
+48
+00:04:53,665 --> 00:04:59,569
+And flat betting with a fixed loss limit gives you the same expectation with a fraction of the ruin risk.
+
+49
+00:05:00,019 --> 00:05:04,099
+So before you put money behind any system, test it.
+
+50
+00:05:04,319 --> 00:05:13,776
+The simulator is free, no signup, at theconstantgambler dot com. Pick a system, pick a bankroll, run five hundred sessions.
+
+51
+00:05:13,996 --> 00:05:20,764
+Read the ruin rate before you read the average — that is the number that decides whether a system is survivable.
+
+52
+00:05:20,984 --> 00:05:27,032
+And if gambling stops being fun, help is free. Links are in the description.
+
