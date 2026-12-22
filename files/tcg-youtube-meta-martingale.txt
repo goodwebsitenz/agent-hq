@@ -1,0 +1,34 @@
+TITLE:
+I Ran Martingale for 50,000 Spins — Here's What Actually Happened
+
+DESCRIPTION:
+Martingale is the oldest betting system in the world: double your bet after every loss, and one win recovers everything plus one unit. I ran it through 50,000 spins of a real roulette simulator — 500 sessions of 100 spins — and the result is not what the system sellers tell you.
+
+Starting bankroll $200, $10 base stake, European single-zero wheel. Martingale went broke in 87% of sessions. Flat betting the same stakes went broke in 6%. Same average loss. Wildly different risk.
+
+Try the free simulator yourself (no signup): https://theconstantgambler.com/tools/roulette-betting-system-simulator/
+
+Chapters:
+0:00 The system
+0:23 Double after every loss
+0:51 Where it breaks
+1:25 The test: 500 sessions
+1:50 What actually happened
+2:20 Martingale vs flat betting
+2:58 Why the edge always wins
+3:28 Does a bigger bankroll help?
+4:04 The American wheel
+4:26 What actually changes the odds
+5:00 Test any system yourself
+
+All numbers in this video come from the simulator above. Simulations use a fair, unbiased wheel and virtual money; the wheel has no memory and no betting system changes the house edge. This is educational content, not gambling advice. 18+.
+
+If gambling has stopped being fun:
+National Council on Problem Gambling (US): https://www.ncpg.org
+Gambling Therapy (international): https://www.gamblingtherapy.org
+
+#roulette #martingale #gambling #casino #bettingstrategy
+
+
+TAGS:
+martingale, martingale system, roulette, roulette strategy, roulette system, does martingale work, roulette simulator, betting systems, casino maths, house edge, gambling strategy, how to play roulette, roulette odds, flat betting, bankroll management, casino probability
