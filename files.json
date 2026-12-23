@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-23T11:36:19+00:00",
+  "updated": "2026-12-23T11:36:25+00:00",
   "files": [
+    {
+      "name": "Threads — healthadvisory.co.nz setup",
+      "url": "files/threads-setup-healthadvisory.md",
+      "kind": "doc",
+      "size": 3202,
+      "meta": "markdown · 5-minute setup · healthadvisory.co.nz",
+      "note": "Instagram is done; now Threads, then link it in Blog2Social.",
+      "added": "2026-12-23"
+    },
     {
       "name": "or-youtube-video-prompt.md",
       "url": "files/or-youtube-video-prompt.md",
