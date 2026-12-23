@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T13:40:59+00:00",
+  "updated": "2026-12-23T11:36:19+00:00",
   "files": [
     {
       "name": "or-youtube-video-prompt.md",
@@ -8,6 +8,15 @@
       "size": 9418,
       "meta": "Markdown · 9.4 KB · 8-step prompt + porting notes",
       "note": "Official Reviews — daily YouTube review video prompt (verbatim) + porting checklist",
+      "added": "2026-12-22"
+    },
+    {
+      "name": "TCG — Poker video: YouTube metadata",
+      "url": "files/tcg-youtube-meta-poker-hand-rankings.txt",
+      "kind": "doc",
+      "size": 2355,
+      "meta": "title · description · chapters · tags",
+      "note": "Copy-paste upload metadata for the poker hand rankings video.",
       "added": "2026-12-22"
     },
     {
@@ -20,6 +29,51 @@
       "added": "2026-12-22"
     },
     {
+      "name": "TCG — Poker Hand Rankings (thumbnail)",
+      "url": "files/tcg-poker-hand-rankings-thumb.jpg",
+      "kind": "image",
+      "size": 29223,
+      "meta": "1280x720 JPG",
+      "note": "YouTube thumbnail for the poker hand rankings video.",
+      "added": "2026-12-22"
+    },
+    {
+      "name": "TCG — Poker Hand Rankings (captions)",
+      "url": "files/tcg-poker-hand-rankings.srt",
+      "kind": "subs",
+      "size": 5730,
+      "meta": "SRT · 5:32 · 66 cues",
+      "note": "Captions for the poker hand rankings video. Upload alongside the mp4.",
+      "added": "2026-12-22"
+    },
+    {
+      "name": "TCG — Martingale video: YouTube metadata",
+      "url": "files/tcg-youtube-meta-martingale.txt",
+      "kind": "doc",
+      "size": 1789,
+      "meta": "title · description · chapters · tags",
+      "note": "Copy-paste upload metadata for the Martingale video.",
+      "added": "2026-12-22"
+    },
+    {
+      "name": "TCG — Martingale 50,000 spins (thumbnail)",
+      "url": "files/tcg-martingale-thumb.jpg",
+      "kind": "image",
+      "size": 33116,
+      "meta": "1280x720 JPG",
+      "note": "YouTube thumbnail for the Martingale video.",
+      "added": "2026-12-22"
+    },
+    {
+      "name": "TCG — Martingale 50,000 spins (captions)",
+      "url": "files/tcg-martingale-50000-spins.srt",
+      "kind": "subs",
+      "size": 6508,
+      "meta": "SRT · 5:30",
+      "note": "Captions for the Martingale video.",
+      "added": "2026-12-22"
+    },
+    {
       "name": "TCG — I Ran Martingale for 50,000 Spins (video)",
       "url": "files/tcg-martingale-50000-spins.mp4",
       "kind": "video",
@@ -27,6 +81,15 @@
       "meta": "5:30 · 1920x1080 · 25fps · NZ voiceover",
       "note": "YouTube video #1. 500 sessions x 100 spins on the live roulette system simulator: 87.2% of Martingale sessions went broke vs 6.0% flat betting. Segues to the roulette betting system simulator.",
       "added": "2026-12-22"
+    },
+    {
+      "name": "TCG — Tool-anchored search demand, refreshed (2026-12-20)",
+      "url": "files/tcg-tool-query-map-2026-12-20.md",
+      "kind": "doc",
+      "size": 5425,
+      "meta": "doc · 2026-12-20 · Bing 25wk",
+      "note": "Refreshed Bing demand for the 14 live tools, clustered per tool, with the article each should pair with.",
+      "added": "2026-12-20"
     },
     {
       "name": "TCG — Content Channel Accounts Checklist (2026-12-20)",
@@ -54,15 +117,6 @@
       "meta": "doc · 2026-12-20 · 60 items",
       "note": "60-article backlog, 10/week for 6 weeks: tool guides, how-to pillars, glossary, and 9 review slots blocked on affiliate links.",
       "added": "2026-12-20"
-    },
-    {
-      "name": "Threads — healthadvisory.co.nz setup",
-      "url": "files/threads-setup-healthadvisory.md",
-      "kind": "doc",
-      "size": 3861,
-      "meta": "markdown · 10-minute phone setup · healthadvisory.co.nz",
-      "note": "Make the Threads profile + Meta app, send me the token.",
-      "added": "2026-12-18"
     },
     {
       "name": "The Constant Gambler — status + what I still need",
